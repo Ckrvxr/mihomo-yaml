@@ -305,7 +305,7 @@ const main = (config) => {
         { match: /Serbia|塞尔维亚|塞爾維亞|\bRS(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇷🇸" },
         { match: /Seychelles|塞舌尔|塞席爾|\bSC(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇸🇨" },
         { match: /Sierra Leone|塞拉利昂|\bSL(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇸🇱" },
-        { match: /Singapore|新加坡|\bSG(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇸🇬" },
+        { match: /Singapore|新加坡|狮城|\bSG(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇸🇬" },
         { match: /Slovakia|斯洛伐克|\bSK(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇸🇰" },
         { match: /Slovenia|斯洛文尼亚|斯洛維尼亞|\bSI(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇸🇮" },
         { match: /Solomon Islands|所罗门群岛|所羅門群島|\bSB(?![a-zA-Z])(?:\d|\s|[\u4e00-\u9fa5])*/, emoji: "🇸🇧" },
