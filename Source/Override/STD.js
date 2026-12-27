@@ -456,8 +456,8 @@ const main = (config) => {
         "RULE-SET,AntiPCDN,🧼 PCDN",
         "RULE-SET,217heidaiAdblockFilters,🔰 AD & Privacy",
         "RULE-SET,DirectProcess,🏡 DIRECT",
-        "RULE-SET,DnsmasqFixs,🚀 PROXY",
         "GEOSITE,category-games@cn,🏡 DIRECT",
+        "RULE-SET,DnsmasqFixs,🚀 PROXY",
         "GEOSITE,cn,🏡 DIRECT",
         "GEOSITE,!cn,🚀 PROXY",
         // ------------------------------------------------------
