@@ -1,0 +1,190 @@
+payload:
+  # Fix dnsmasq-china-list misclassifications: route these via proxy before GEOSITE,cn
+  # PikPak
+  - DOMAIN-SUFFIX,mypikpak.com
+  - DOMAIN-SUFFIX,mypikpak.net
+  - DOMAIN-SUFFIX,pikpak.me
+  - DOMAIN-SUFFIX,pikpakdrive.com
+  # Futu 富途
+  - DOMAIN-SUFFIX,futu5.com
+  - DOMAIN-SUFFIX,futuau.com
+  - DOMAIN-SUFFIX,futuesop.com
+  - DOMAIN-SUFFIX,futufin.com
+  - DOMAIN-SUFFIX,futuhn.com
+  - DOMAIN-SUFFIX,futuniuniu.com
+  - DOMAIN-SUFFIX,futunn.com
+  - DOMAIN-SUFFIX,futustatic.com
+  - DOMAIN-SUFFIX,fututrade.com
+  - DOMAIN-SUFFIX,fututrustee.com
+  # moomoo 富途海外版
+  - DOMAIN-SUFFIX,moomoo.com
+  - DOMAIN-SUFFIX,moomooequity.com
+  - DOMAIN-SUFFIX,moomootrustee.com
+  # Tiger Brokers 老虎证券
+  - DOMAIN-SUFFIX,itiger.com
+  - DOMAIN-SUFFIX,itigerup.com
+  - DOMAIN-SUFFIX,itigergrowth.com
+  - DOMAIN-SUFFIX,itigergrowtha.com
+  - DOMAIN-SUFFIX,laohu8.com
+  - DOMAIN-SUFFIX,xiaohu8.com
+  - DOMAIN-SUFFIX,tigerbbs.com
+  - DOMAIN-SUFFIX,tigerbrokers.com
+  - DOMAIN-SUFFIX,tigerbrokers.net
+  - DOMAIN-SUFFIX,tigerfintech.com
+  # Longbridge 长桥
+  - DOMAIN-SUFFIX,lbctrl.com
+  - DOMAIN-SUFFIX,lbkrs.com
+  - DOMAIN-SUFFIX,longbridgeapp.com
+  - DOMAIN-SUFFIX,longbridgehk.com
+  # LongPort 长桥国际
+  - DOMAIN-SUFFIX,wbrks.com
+  # Nikke 胜利女神：妮姬
+  # - DOMAIN-SUFFIX,nikke-de.com
+  # - DOMAIN-SUFFIX,nikke-en.com
+  # - DOMAIN-SUFFIX,nikke-fr.com
+  # - DOMAIN-SUFFIX,nikke-jp.com
+  # - DOMAIN-SUFFIX,nikke-kr.com
+  # - DOMAIN-SUFFIX,nikke-sea.com
+  # miHoYo 米哈游
+  # - DOMAIN-SUFFIX,genshinimpact.com
+  # - DOMAIN-SUFFIX,honkaiimpact3.com
+  # - DOMAIN-SUFFIX,honkaistarrail.com
+  # - DOMAIN-SUFFIX,hoyo.link
+  # - DOMAIN-SUFFIX,hoyoverse.com
+  # - DOMAIN-SUFFIX,n0vadesktop.com
+  # - DOMAIN-SUFFIX,zenlesszonezero.com
+  # Yostar 悠星
+  # - DOMAIN-SUFFIX,yostar.net
+  # Pokémon UNITE 宝可梦大集结
+  # - DOMAIN-SUFFIX,pokemon-unitepgame.com
+  # Binance 币安
+  - DOMAIN-SUFFIX,binancezh.kim
+  - DOMAIN-SUFFIX,binancezh.link
+  # TikTok 抖音国际版
+  - DOMAIN-SUFFIX,tik-tokapi.com
+  - DOMAIN-SUFFIX,tiktokrow-cdn.com
+  # Likee
+  - DOMAIN-SUFFIX,like.video
+  - DOMAIN-SUFFIX,likee.video
+  - DOMAIN-SUFFIX,likeevideo.ru
+  # Age Anime AGE动漫
+  - DOMAIN-SUFFIX,age.tv
+  - DOMAIN-SUFFIX,agedm.app
+  - DOMAIN-SUFFIX,agefans.com
+  # Sci-Hub
+  - DOMAIN-SUFFIX,sci-hub.ee
+  # Webnovel 起点国际
+  - DOMAIN-SUFFIX,webnovel.com
+  # JOOX
+  - DOMAIN-SUFFIX,joox.com
+  # ACS 美国化学会
+  - DOMAIN-SUFFIX,acs.org
+  # Hotcoin 热币
+  - DOMAIN-SUFFIX,hotcoin.com
+  # OKLink 欧科云链
+  - DOMAIN-SUFFIX,oklink.com
+  # Lovart
+  - DOMAIN-SUFFIX,lovart.ai
+  # LDPlayer 雷电模拟器
+  # - DOMAIN-SUFFIX,ldplayer.net
+  # MAA 明日方舟辅助
+  # - DOMAIN-SUFFIX,maa.plus
+  # PRTS 明日方舟维基
+  # - DOMAIN-SUFFIX,prts.plus
+  # ASMR Online
+  - DOMAIN-SUFFIX,as.mr
+  # Chinamule
+  - DOMAIN-SUFFIX,chinamule.com
+  # Furrybar
+  - DOMAIN-SUFFIX,furrybar.com
+  # Hechaji
+  - DOMAIN-SUFFIX,hechaji.com
+  # Liuxiaotong
+  - DOMAIN-SUFFIX,liuxiaotong.com
+  # Opus Gaming
+  # - DOMAIN-SUFFIX,opus-gaming.com
+  # PowerCX 风铃系统
+  - DOMAIN-SUFFIX,powercx.com
+  # Zhijianfengyi
+  - DOMAIN-SUFFIX,zhijianfengyi.com
+  # iGK Broker
+  - DOMAIN-SUFFIX,igkbroker.com
+  # 91cy
+  - DOMAIN-SUFFIX,91cy.app
+  # 99thz
+  - DOMAIN-SUFFIX,99thz.com
+  # AA77KK
+  - DOMAIN-SUFFIX,aa77kk.com
+  # ASMR.gay
+  - DOMAIN-SUFFIX,asmr.gay
+  # Avstar4
+  - DOMAIN-SUFFIX,avstar4.com
+  # CXACG 橙心社
+  - DOMAIN-SUFFIX,cxacg.com
+  # Eilieili
+  - DOMAIN-SUFFIX,eilieili.cc
+  # Fi11
+  - DOMAIN-SUFFIX,fi11.com
+  # Footseen
+  - DOMAIN-SUFFIX,footseen.com
+  # JHXL SM调教圈论坛
+  - DOMAIN-SUFFIX,jhxl.org
+  # Mangafuna
+  - DOMAIN-SUFFIX,mangafuna.xyz
+  # PicACG 哔咔漫画
+  - DOMAIN-SUFFIX,picacgp.com
+  # Sifang Club
+  - DOMAIN-SUFFIX,sifangclub.com
+  # Tantaly
+  - DOMAIN-SUFFIX,tantaly.com
+  # Panda Video 熊猫看片 (xn--2vxsp6vi4j.com)
+  - DOMAIN-SUFFIX,xn--2vxsp6vi4j.com
+  # Anti-block 防屏蔽 (xn--sgt856gbjl.cc)
+  - DOMAIN-SUFFIX,xn--sgt856gbjl.cc
+  # Alibaba Cloud 阿里云
+  # - DOMAIN-SUFFIX,alibabacloud.com
+  # - DOMAIN-SUFFIX,alicloud.com
+  # Qwen 通义千问
+  # - DOMAIN-SUFFIX,qwen.ai
+  # - DOMAIN-SUFFIX,qwenlm.ai
+  # Kimi 月之暗面
+  # - DOMAIN-SUFFIX,kimi.ai
+  # - DOMAIN-SUFFIX,moonshot.ai
+  # MiniMax 稀宇科技
+  # - DOMAIN-SUFFIX,minimax.io
+  # Qoder
+  # - DOMAIN-SUFFIX,qoder.com
+  # cnBeta
+  - DOMAIN-SUFFIX,cnbetacdn.com
+  # cnpm 淘宝镜像
+  # - DOMAIN-SUFFIX,cnpmjs.org
+  # CTYun 天翼云
+  # - DOMAIN-SUFFIX,ctyun.online
+  # Calgon Carbon 卡尔冈炭素
+  # - DOMAIN-SUFFIX,calgoncarbon-china.com
+  # Galaxy Store 三星应用商店
+  - DOMAIN-SUFFIX,galaxyappstore.com
+  # HP Store China 惠普中国商城
+  # - DOMAIN-SUFFIX,hpstore-china.com
+  # InShot
+  - DOMAIN-SUFFIX,inshotapp.com
+  # Kuke 库客音乐
+  - DOMAIN-SUFFIX,kuke.com
+  # Microsoft UWP
+  - DOMAIN-SUFFIX,microsoftuwp.com
+  # MINISO 名创优品
+  # - DOMAIN-SUFFIX,miniso.com
+  # Quantil
+  - DOMAIN-SUFFIX,quantil.com
+  # Oka Apps
+  - DOMAIN-SUFFIX,okaapps.com
+  # OMOBI 遊戲攻略網
+  - DOMAIN-SUFFIX,omobi.cc
+  # HSHXKJ
+  - DOMAIN-SUFFIX,hshsxkj.com
+  # Huati
+  - DOMAIN-SUFFIX,huati.cc
+  # nike.host
+  - DOMAIN-SUFFIX,nike.host
+  # Yantaqu
+  - DOMAIN-SUFFIX,yantaqu.com

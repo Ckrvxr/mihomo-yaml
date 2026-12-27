@@ -23,6 +23,7 @@ The **core** feature is process run in **local** environment completely! Don't n
 | **DirectProcess** | Prevents proxy tools and P2P download software from using the proxy |
 | **AntiAntiFraud** | Strongly blocks anti-fraud programs on mobile phones, including automatic uploading of app lists |
 | **AntiPCDN** | Blocks P2P CDN to accelerate streaming access |
+| **DnsmasqFixs** | Proxies domains misclassified into CN by dnsmasq-china-list |
 | **217heidai/adblockfilters** | Blocks ads and telemetry for all device |
 | **AWAvenue** | Blocks ads and telemetry for mobile phone |
 | **Firehol Level 1** | Blocks malicious IP addresses |

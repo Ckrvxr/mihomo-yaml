@@ -141,6 +141,13 @@ const main = (config) => {
             "interval": 43200, // 12H
             "url": `${cdnBase}Ckrvxr/mihomo-yaml@main/Source/Addition/DirectProcess.yaml`
         },
+        "DnsmasqFixs": {
+            "type": "http",
+            "behavior": "classical",
+            "format": "yaml",
+            "interval": 43200, // 12H
+            "url": `${cdnBase}Ckrvxr/mihomo-yaml@main/Source/Addition/DnsmasqFixs.yaml`
+        },
         "firehol_level1": {
             "type": "http",
             "behavior": "ipcidr",
@@ -449,6 +456,7 @@ const main = (config) => {
         "RULE-SET,AntiPCDN,🧼 PCDN",
         "RULE-SET,217heidaiAdblockFilters,🔰 AD & Privacy",
         "RULE-SET,DirectProcess,🏡 DIRECT",
+        "RULE-SET,DnsmasqFixs,🚀 PROXY",
         "GEOSITE,category-games@cn,🏡 DIRECT",
         "GEOSITE,cn,🏡 DIRECT",
         "GEOSITE,!cn,🚀 PROXY",

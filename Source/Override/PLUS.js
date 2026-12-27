@@ -141,6 +141,13 @@ const main = (config) => {
             "interval": 43200, // 12H
             "url": `${cdnBase}Ckrvxr/mihomo-yaml@main/Source/Addition/DirectProcess.yaml`
         },
+        "DnsmasqFixs": {
+            "type": "http",
+            "behavior": "classical",
+            "format": "yaml",
+            "interval": 43200, // 12H
+            "url": `${cdnBase}Ckrvxr/mihomo-yaml@main/Source/Addition/DnsmasqFixs.yaml`
+        },
         "firehol_level1": {
             "type": "http",
             "behavior": "ipcidr",
@@ -634,6 +641,7 @@ const main = (config) => {
         "GEOSITE,stripe,💳 Stripe",
         "GEOSITE,category-cryptocurrency,🔗 Blockchain & Crypto",
         "GEOSITE,category-porn,🫣 Secret",
+        "RULE-SET,DnsmasqFixs,🚀 PROXY",
         "GEOSITE,cn,🏡 DIRECT",
         "GEOSITE,!cn,🚀 PROXY",
         // ------------------------------------------------------
