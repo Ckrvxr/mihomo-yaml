@@ -21,11 +21,11 @@ const main = (config) => {
     config["udp"] = true;
     config["tun"] = {
         "enable": true,
-        "stack": "mixed",
+        "stack": "mips",
         "auto-route": true,
         "auto-redirect": true,
         "auto-detect-interface": true,
-        "mtu": 1500,
+        "mtu": 9000,
         "dns-hijack": [
             "udp://any:53",
             "tcp://any:53"
