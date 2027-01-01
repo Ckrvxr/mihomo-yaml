@@ -52,6 +52,7 @@ payload:
   # - DOMAIN-SUFFIX,hoyo.link
   # - DOMAIN-SUFFIX,hoyoverse.com
   # - DOMAIN-SUFFIX,n0vadesktop.com
+  # - DOMAIN-SUFFIX,starrails.com
   # - DOMAIN-SUFFIX,zenlesszonezero.com
   # Yostar 悠星
   # - DOMAIN-SUFFIX,yostar.net
@@ -154,6 +155,8 @@ payload:
   # - DOMAIN-SUFFIX,minimax.io
   # Qoder
   # - DOMAIN-SUFFIX,qoder.com
+  # WorkBuddy 腾讯 AI 办公助手
+  # - DOMAIN-SUFFIX,workbuddy.ai
   # cnBeta
   - DOMAIN-SUFFIX,cnbetacdn.com
   # cnpm 淘宝镜像
