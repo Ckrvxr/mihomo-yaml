@@ -578,6 +578,27 @@ const main = (config) => {
         },
         // -------------------------------------------------------------------------------------
         {
+            name: "📦 Dropbox",
+            type: "select",
+            proxies: ["🚀 PROXY", "⚡ AUTO", "🏡 DIRECT", ...filteredProxies]
+        },
+        {
+            name: "☁️ MEGA",
+            type: "select",
+            proxies: ["🚀 PROXY", "⚡ AUTO", "🏡 DIRECT", ...filteredProxies]
+        },
+        {
+            name: "🔥 MediaFire",
+            type: "select",
+            proxies: ["🚀 PROXY", "⚡ AUTO", "🏡 DIRECT", ...filteredProxies]
+        },
+        {
+            name: "🧲 PikPak",
+            type: "select",
+            proxies: ["🚀 PROXY", "⚡ AUTO", "🏡 DIRECT", ...filteredProxies]
+        },
+        // -------------------------------------------------------------------------------------
+        {
             name: "💰 PayPal",
             type: "select",
             proxies: ["🚀 PROXY", "⚡ AUTO", "🏡 DIRECT", ...filteredProxies]
@@ -637,6 +658,10 @@ const main = (config) => {
         "GEOSITE,twitter,🕊️ X",
         "GEOSITE,telegram,✈️ Telegram",
         "GEOSITE,discord,🎙️ Discord",
+        "GEOSITE,dropbox,📦 Dropbox",
+        "GEOSITE,mega,☁️ MEGA",
+        "DOMAIN-SUFFIX,mediafire.com,🔥 MediaFire",
+        "GEOSITE,pikpak,🧲 PikPak",
         "GEOSITE,paypal,💰 PayPal",
         "GEOSITE,stripe,💳 Stripe",
         "GEOSITE,category-cryptocurrency,🔗 Blockchain & Crypto",
